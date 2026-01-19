@@ -1,0 +1,38 @@
+
+## 2. SEKTÖR ARAŞTIRMASI VE RAPORLAMA
+
+### Alan: Mobil Uygulama Geliştirme
+
+### 1. Alan Seçimi
+
+Mobil uygulama geliştirme, Android ve iOS platformları için kullanıcı ihtiyaçlarına yönelik mobil yazılımların tasarlanması, geliştirilmesi ve yayınlanmasını kapsayan bir yazılım alanıdır. Günümüzde akıllı telefon kullanımının artmasıyla birlikte mobil uygulamalar; eğitim, e-ticaret, sağlık ve eğlence gibi birçok sektörde önemli bir yere sahiptir. Bu nedenle mobil uygulama geliştirme, yazılım mühendisleri için geniş iş ve kariyer olanakları sunmaktadır.
+
+---
+
+### 2. Teknoloji Analizi
+
+Mobil uygulama geliştirme alanında en yaygın kullanılan üç temel teknoloji aşağıda açıklanmıştır:
+
+**Kotlin:**
+Kotlin, Android uygulama geliştirme için Google tarafından resmi olarak desteklenen modern bir programlama dilidir. Java’ya göre daha sade bir sözdizimine sahip olması, güvenli ve okunabilir kod yazılmasına olanak sağlaması nedeniyle tercih edilmektedir.
+
+**Flutter:**
+Flutter, Google tarafından geliştirilen ve tek bir kod tabanı ile hem Android hem de iOS uygulamaları geliştirmeyi mümkün kılan bir framework’tür. Hızlı arayüz geliştirme ve yüksek performans sunması sayesinde son yıllarda popülerliği artmıştır.
+
+**Firebase:**
+Firebase, mobil uygulamalar için kimlik doğrulama, veritabanı, bulut depolama ve bildirim servisleri sunan bulut tabanlı bir platformdur. Uygulama geliştirme sürecini hızlandırması ve kolay entegrasyon sağlaması nedeniyle yaygın olarak kullanılmaktadır.
+
+---
+
+### 3. Şirket Analizi
+
+Mobil uygulama geliştirme alanında faaliyet gösteren ve çalışmak istenebilecek iki şirket aşağıda incelenmiştir:
+
+**Google:**
+Google, Android işletim sisteminin geliştiricisi olması nedeniyle mobil teknolojilerin merkezinde yer almaktadır. Mobil uygulama geliştirme araçları ve platformları konusunda sektöre yön veren bir firmadır. Bu nedenle mobil yazılım alanında kariyer yapmak isteyenler için önemli bir şirkettir.
+
+**Trendyol:**
+Trendyol, Türkiye merkezli büyük bir e-ticaret firmasıdır. Mobil uygulamalar üzerinden milyonlarca kullanıcıya hizmet vermesi, büyük ölçekli yazılım projeleri yürütmesi ve yerli bir teknoloji şirketi olması nedeniyle tercih edilmiştir.
+
+---
+
